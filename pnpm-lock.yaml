@@ -221,7 +221,7 @@ importers:
         version: 5.3.0
       '@lucide/svelte':
         specifier: ^1.48.0
-        version: 1.84.0(svelte@5.59.2(@typescript-eslint/types@8.55.0))
+        version: 1.85.0(svelte@5.59.2(@typescript-eslint/types@8.55.0))
       '@playwright/test':
         specifier: 'catalog:'
         version: 1.65.1
@@ -844,8 +844,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@lucide/svelte@1.84.0':
-    resolution: {integrity: sha512-MdC8yG6N0Qc0vYlPa44KnFQ7Uaduy+YVsaNQy31C1gMvXTjyUTGvw/WlGfJLdnC11FM0jN4XSqPiwb1dZj9piw==}
+  '@lucide/svelte@1.85.0':
+    resolution: {integrity: sha512-PgXHTZaQrr5rmcEkZ4mPGnpSipNa247JfpE1IUdzwVaulg03Sp+eH5CPwVzl6zbazVABSxkKAdUHdx4LsbWHHQ==}
     peerDependencies:
       svelte: ^5
 
@@ -3243,7 +3243,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@lucide/svelte@1.84.0(svelte@5.59.2(@typescript-eslint/types@8.55.0))':
+  '@lucide/svelte@1.85.0(svelte@5.59.2(@typescript-eslint/types@8.55.0))':
     dependencies:
       svelte: 5.59.2(@typescript-eslint/types@8.55.0)
 
