@@ -221,7 +221,7 @@ importers:
         version: 5.3.1
       '@lucide/svelte':
         specifier: ^1.48.0
-        version: 1.89.0(svelte@5.61.0)
+        version: 1.91.0(svelte@5.61.0)
       '@playwright/test':
         specifier: 'catalog:'
         version: 1.66.0
@@ -800,8 +800,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@lucide/svelte@1.89.0':
-    resolution: {integrity: sha512-O1343lq1/N/Iwi8z43ceUpa/7ZatvZYJf7EZNfCgQKlQ4pDXjpsDnEScpQDkDT8zFWCGdCYu+sET1503f/5nAw==}
+  '@lucide/svelte@1.91.0':
+    resolution: {integrity: sha512-o/xI0YhNkMQrsvfRsYpIvIqYa62Z/1R5nXnsHISLUBJGKG47esEPv5wssKdEuqB06Lb0l47ivXxoY/qYamUAHQ==}
     peerDependencies:
       svelte: ^5
 
@@ -2972,7 +2972,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@lucide/svelte@1.89.0(svelte@5.61.0)':
+  '@lucide/svelte@1.91.0(svelte@5.61.0)':
     dependencies:
       svelte: 5.61.0
 
