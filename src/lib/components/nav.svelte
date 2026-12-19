@@ -22,17 +22,17 @@
 	>
 		<span class="dial" aria-hidden="true"></span>
 		<!-- the home page's h1 already shows the name -->
-		<span class={{ 'sr-only': current('/') }}
-			>Characters from Password</span
-		>
+		<span class={{ 'sr-only': current('/') }}>
+			Characters from Password
+		</span>
 	</a>
 
 	<ul class="links">
 		{#each links as { href, name } (href)}
 			<li>
-				<a {href} aria-current={current(href) ? 'page' : undefined}
-					>{name}</a
-				>
+				<a {href} aria-current={current(href) ? 'page' : undefined}>
+					{name}
+				</a>
 			</li>
 		{/each}
 	</ul>

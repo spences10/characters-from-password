@@ -92,9 +92,9 @@
 					Enter the {join_list(picked.map((i) => ordinal(i + 1)))}
 					{picked.length === 1 ? 'character' : 'characters'}
 				</h2>
-				<button type="button" class="clear" onclick={clear}
-					>Clear</button
-				>
+				<button type="button" class="clear" onclick={clear}>
+					Clear
+				</button>
 			</div>
 			<dl>
 				{#each picked as index (index)}

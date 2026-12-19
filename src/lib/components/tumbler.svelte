@@ -51,8 +51,10 @@
 				class="face"
 				class:blank={i === 0}
 				class:target={i === TARGET && glyph !== null}
-				style:--i={i}>{face === ' ' ? '␣' : face}</span
+				style:--i={i}
 			>
+				{face === ' ' ? '␣' : face}
+			</span>
 		{/each}
 	</span>
 </span>

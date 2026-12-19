@@ -21,8 +21,10 @@
 		Made by <a
 			href="https://scottspence.com"
 			target="_blank"
-			rel="noopener noreferrer">Scott Spence</a
-		>. © {new Date().getFullYear()}
+			rel="noopener noreferrer"
+		>
+			Scott Spence
+		</a>. © {new Date().getFullYear()}
 	</p>
 	<ul>
 		{#each socials as { label, href, icon: Icon } (href)}
