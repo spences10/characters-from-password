@@ -5,9 +5,9 @@ catalog:
   '@vitest/browser-playwright': 5.1.2
   '@vitest/coverage-v8': 5.1.2
   playwright: 1.66.1
-  vite-plus: 1.11.1
+  vite-plus: 1.12.0
   vitest: 5.1.2
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
 
 allowBuilds:
   '@tailwindcss/oxide': true
