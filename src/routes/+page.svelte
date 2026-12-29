@@ -66,9 +66,11 @@
 				aria-pressed={visible}
 				onclick={() => (visible = !visible)}
 			>
-				{#if visible}<EyeOff aria-hidden="true" />{:else}<Eye
-						aria-hidden="true"
-					/>{/if}
+				{#if visible}
+					<EyeOff aria-hidden="true" />
+				{:else}
+					<Eye aria-hidden="true" />
+				{/if}
 				<span class="sr-only">Show password</span>
 			</button>
 		</div>

@@ -54,7 +54,11 @@
 	{@render input?.()}
 
 	<ul class="rail" aria-label="Password positions">
-		{#each positions as char, index (char === null ? `idle-${index}` : index)}
+		{#each
+			positions as char, index (char === null
+				? `idle-${index}`
+				: index)
+		}
 			{@const is_selected = char !== null && selected.has(index)}
 			<li>
 				<button

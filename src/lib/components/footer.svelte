@@ -18,7 +18,8 @@
 
 <footer>
 	<p>
-		Made by <a
+		Made by
+		<a
 			href="https://scottspence.com"
 			target="_blank"
 			rel="noopener noreferrer"
