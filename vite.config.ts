@@ -25,6 +25,13 @@ export default defineConfig({
 		}),
 		tailwindcss(),
 	],
+	environments: {
+		ssr: {
+			// Scan routes up front so Vite doesn't reload Svelte mid-render
+			// when the Cloudflare adapter starts with just its worker entry.
+			optimizeDeps: { entries: ['src/routes/**/+*.{svelte,ts}'] },
+		},
+	},
 	fmt: {
 		useTabs: true,
 		singleQuote: true,
