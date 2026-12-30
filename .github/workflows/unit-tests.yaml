@@ -67,10 +67,7 @@ jobs:
             exit 1
           fi
 
-      - name: Lint and format
-        run: pnpm lint
-
-      - name: Type check
+      - name: Lint, format and type check
         run: pnpm check
 
       - name: Build application

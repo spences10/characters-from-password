@@ -16,6 +16,5 @@ allowBuilds:
 overrides:
   vite@*: 'catalog:'
   vitest@*: 'catalog:'
-peerDependencyRules:
-  allowedVersions:
-    vite: '8.4.5000'
+  # runed 0.35.1 still specifies Kit 2 for its optional peer.
+  'runed@0.35.1>@sveltejs/kit:peer': ^2.21.0 || ^3.0.0

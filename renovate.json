@@ -3,9 +3,9 @@
 	"minimumReleaseAge": "2 days",
 	"packageRules": [
 		{
-			"description": "SvelteKit requires the TypeScript 6 compiler API; the @typescript/native alias can track TypeScript 7 independently.",
-			"matchDepNames": ["typescript"],
-			"allowedVersions": "<7"
+			"description": "Cloudflare Pages support was removed in adapter v9.",
+			"matchPackageNames": ["@sveltejs/adapter-cloudflare"],
+			"allowedVersions": "<9"
 		},
 		{
 			"description": "Update Vite+ and its aliased Vite core together; run vp migrate to align bundled test dependencies.",
