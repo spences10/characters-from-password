@@ -48,9 +48,10 @@
 	<span class="drum" style:--angle="{angle}deg">
 		{#each faces as face, i (i)}
 			<span
-				class="face"
-				class:blank={i === 0}
-				class:target={i === TARGET && glyph !== null}
+				class={[
+					'face',
+					{ blank: i === 0, target: i === TARGET && glyph !== null },
+				]}
 				style:--i={i}
 			>
 				{face === ' ' ? '␣' : face}

@@ -59,7 +59,9 @@
 				? `idle-${index}`
 				: index)
 		}
-			{@const is_selected = char !== null && selected.has(index)}
+			{const is_selected = $derived(
+				char !== null && selected.has(index),
+			)}
 			<li>
 				<button
 					type="button"
