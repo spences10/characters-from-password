@@ -16,5 +16,7 @@ allowBuilds:
 overrides:
   vite@*: 'catalog:'
   vitest@*: 'catalog:'
+  # Typography pins 6.0.10; 6.1.6 fixes both selector parsing advisories.
+  '@tailwindcss/typography>postcss-selector-parser@6.0.10': 6.1.6
   # runed 0.35.1 still specifies Kit 2 for its optional peer.
   'runed@0.35.1>@sveltejs/kit:peer': ^2.21.0 || ^3.0.0
